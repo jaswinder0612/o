@@ -1,0 +1,42 @@
+export default function SearchBox() {
+  return (
+    <div
+      className="
+        glass-input
+        mx-auto
+        mt-10
+        flex
+        w-[634px]
+        h-[56px]
+        items-center
+        rounded-full
+        px-2
+      "
+    >
+      <input
+        type="text"
+        placeholder="Document"
+        className="
+          flex-1
+          bg-transparent
+          px-4
+          text-sm
+          outline-none
+          placeholder:text-black/50
+        "
+      />
+
+      <button
+        className="
+          rounded-full
+          bg-blue-500
+          px-8
+          py-3
+          text-white
+        "
+      >
+        Download
+      </button>
+    </div>
+  );
+}
