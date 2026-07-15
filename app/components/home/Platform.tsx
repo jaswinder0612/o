@@ -32,6 +32,10 @@ const platforms = [
     name: "TikTok",
     image: "/images/tiktok.png",
   },
+    {
+    name: "Terabox1",
+    image: "/images/terabox.png",
+  },
   {
     name: "Xhamster",
     image: "/images/Xhamster.png",
@@ -49,11 +53,14 @@ const platforms = [
 export default function Platforms() {
   return (
     <section className="py-16">
-      <h2 className="mb-8 text-center text-2xl font-bold leading-[100%] tracking-[-0.04em]">
+      {/* <h2 className="mb-8 text-center text-2xl leading-[100%] tracking-[-0.04em]">
         All Resources
-      </h2>
+      </h2> */}
+      <h2 className="mb-8 text-center text-2xl leading-[100%] tracking-[-0.04em] [text-shadow:0_0_10px_rgba(255,255,255,0.8)]">
+  All Resources
+</h2>
 
-      <div className="mx-auto flex max-w-[900px] flex-wrap justify-center gap-6">
+      <div className="mx-auto flex max-w-[900px] flex-wrap justify-center gap-4">
         {platforms.map((platform) => (
           <div
             key={platform.name}

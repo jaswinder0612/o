@@ -53,6 +53,7 @@ export default function Header() {
             bg-gradient-to-b
             from-[#0059D7]
             to-[#58BCFF]
+            bg-blue-500
           "
         >
           How It Works

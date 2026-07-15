@@ -7,7 +7,7 @@ export default function SearchBox() {
         mt-10
         flex
         w-[634px]
-        h-[56px]
+        h-[60px]
         items-center
         rounded-full
         px-2
@@ -29,10 +29,11 @@ export default function SearchBox() {
       <button
         className="
           rounded-full
-          bg-blue-500
+          bg-[#58BCFF]
           px-8
           py-3
           text-white
+            to-[#58BCFF]
         "
       >
         Download
