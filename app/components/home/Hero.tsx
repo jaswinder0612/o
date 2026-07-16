@@ -1,8 +1,13 @@
 import SearchBox from "./SearchBox";
 
-export default function Hero() {
+type HeroProps = {
+  onSearch: (url: string) => void;
+};
+
+export default function Hero({ onSearch }: HeroProps) {
+
   return (
-    <section className="pt-[68px] text-center">
+    <section className=" w-full pt-[68px] text-center">
       <span
         className="
     inline-flex
@@ -34,8 +39,10 @@ export default function Hero() {
       <p className="mx-auto mt-6 max-w-2xl font-normal text-base">
         Creators upload files via Dashboard or Telegram Bots. Consumers access them on the app. Monetization starts from the 1st view.
       </p>
+      <div className="mx-auto mt-8 flex justify-center">
+        <SearchBox onSearch={onSearch} />
 
-      <SearchBox />
+      </div>
     </section>
   );
 }
