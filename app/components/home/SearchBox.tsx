@@ -18,7 +18,7 @@ export default function SearchBox({ onSearch }: Props) {
   };
 
   return (
-    <div className="liquid-glass !p-0 mx-auto flex h-[60px] w-[640px] items-center rounded-full">
+    <div className="glass-input !p-0 mx-auto flex h-[60px] w-[640px] items-center rounded-full">
       <input
       id="serach"
         value={url}

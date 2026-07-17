@@ -61,7 +61,7 @@ export default function Platforms() {
         {platforms.map((platform) => (
           <div
             key={platform.name}
-            className="liquid-glass flex h-[62px] font-bold items-center gap-3 rounded-[44px] px-[12px] py-[11px]"
+            className="liquid-glass flex h-[62px] font-normal items-center gap-3 rounded-[44px] px-[12px] py-[11px]"
           >
             <Image
               src={platform.image}

@@ -38,7 +38,7 @@ export default function Footer() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-base font-bold transition-colors hover:text-[#58BCFF]"
+                className="text-base font-normal transition-colors hover:text-[#58BCFF]"
               >
                 {item.name}
               </Link>
@@ -49,14 +49,14 @@ export default function Footer() {
           <div className="flex items-center gap-10">
             <Link
               href="#"
-              className="text-base font-bold  hover:text-[#58BCFF]"
+              className="text-base font-font-normal hover:text-[#58BCFF]"
             >
               Download Now
             </Link>
 
             <Link
               href="#"
-              className="text-base font-bold  hover:text-[#58BCFF]"
+              className="text-base font-normal hover:text-[#58BCFF]"
             >
               Terms & Conditions
             </Link>
@@ -65,7 +65,7 @@ export default function Footer() {
 
         {/* ---------------- Row 3 ---------------- */}
         <div>
-          <p className="text-sm font-bold">
+          <p className="text-sm font-normal text-black">
             © 2026 Menufy UI Kit. All rights reserved.
           </p>
         </div>
