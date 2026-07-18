@@ -19,7 +19,7 @@ export default function VideoResultCard({ url }: Props) {
 
   const connectDownloadWebSocket = (jobId: string) => {
     const ws = new WebSocket(
-      `ws://127.0.0.1:8005/download/${jobId}/ws`
+      `wss://56f0-106-51-221-231.ngrok-free.app/download/${jobId}/ws`
     );
 
     ws.onopen = () => {
@@ -90,24 +90,6 @@ export default function VideoResultCard({ url }: Props) {
       setLoading(false);
     }
   };
-
-  // const handleDownload = async () => {
-  //   try {
-  //     setLoading(true);
-  //     const response = await downloadVideo({
-  //       url,
-  //       quality,
-  //     });
-
-  //     console.log(response);
-  //     alert("Download request sent successfully!");
-  //   } catch (err) {
-  //     console.error(err);
-  //     alert("Something went wrong");
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
 
 
   useEffect(() => {
