@@ -1,7 +1,4 @@
-
-
 import Image from "next/image";
-
 
 const platforms = [
   {
@@ -32,7 +29,6 @@ const platforms = [
     name: "TikTok",
     image: "/images/tiktok.png",
   },
-  
   {
     name: "Xhamster",
     image: "/images/Xhamster.png",
@@ -49,31 +45,21 @@ const platforms = [
 
 export default function Platforms() {
   return (
-    <section className="py-16">
-      {/* <h2 className="mb-8 text-center text-2xl leading-[100%] tracking-[-0.04em]">
-        All Resources
-      </h2> */}
-      <h2 className="mb-8 text-center text-2xl leading-[100%] tracking-[-0.04em] [text-shadow:0_0_10px_rgba(255,255,255,0.8)]">
-  All Resources
-</h2>
-
-      <div className="mx-auto flex max-w-[900px] flex-wrap justify-center gap-4">
+    <section id="resources" className="resources" aria-label="All resources">
+      <h2>All Resources</h2>
+      <div className="resource-list">
         {platforms.map((platform) => (
-          <div
-            key={platform.name}
-            className="liquid-glass flex h-[62px] font-normal items-center gap-3 rounded-[44px] px-[12px] py-[11px]"
-          >
-            <Image
-              src={platform.image}
-              alt={platform.name}
-              width={28}
-              height={28}
-            />
-
-            <span className="text-[16px] font-normal">
-              {platform.name}
+          <span className="resource-chip">
+            <span className="resource-icon">
+              <Image
+                src={platform.image}
+                alt={platform.name}
+                width={28}
+                height={28}
+              />
             </span>
-          </div>
+            {platform.name}
+          </span>
         ))}
       </div>
     </section>

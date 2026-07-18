@@ -1,28 +1,22 @@
 import Footer from "./components/layout/Footer";
 import Header from "./components/layout/Header";
-import { Space_Grotesk } from "next/font/google";
-
 import "./globals.css";
-import PageBackground from "./components/layout/PageBackground";
+import Hero from "./components/home/Hero";
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-});
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout() {
   return (
     <html lang="en">
-      
-      <body className={spaceGrotesk.className}>
-        <PageBackground />
-        <Header />
-        <main>{children}</main>
-        <Footer/>
+      <body
+        className="inter_fa93af41-module__0D_jrq__className"
+        data-new-gr-c-s-check-loaded="14.1310.0"
+        data-gr-ext-installed=""
+      >
+        <div hidden></div>
+        <main className="site-shell">
+          <Header />
+          <Hero />
+          <Footer />
+        </main>
       </body>
     </html>
   );

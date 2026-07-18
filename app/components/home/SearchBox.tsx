@@ -6,29 +6,28 @@ type Props = {
   onSearch: (url: string) => void;
 };
 
-export default function SearchBox({ onSearch }: Props) {
+export default function SearchBox() {
   const [url, setUrl] = useState("");
 
   const handleSearch = () => {
-    if (!url.trim()) {
-      alert("Please enter a URL");
-      return;
-    }
-    onSearch(url);
-  };
+    console.log('hii',url)
+    //  do the api call here
 
+  };
+  const onChangeText = (e: any) => {
+    setUrl(e.target.value);
+  };
   return (
-    <div className="glass-input !p-0 mx-auto flex h-[60px] w-[640px] items-center rounded-full">
+    <form className="search-form" onSubmit={handleSearch}>
       <input
-      id="serach"
-        value={url}
-        onChange={(e) => setUrl(e.target.value)}
+        id="serach"
+        aria-label="Video URL"
         placeholder="Paste URL..."
-        className="flex-1 bg-transparent px-4 outline-none"
+        type="url"
+        onChange={onChangeText}
       />
-      {/* {url.trim() && ( */}
-        <button className="rounded-[30px] h-[60px] bg-[#58BCFF] px-6 py-2 text-white font-medium hover:bg-[#42B2FF] disabled:opacity-70 " onClick={handleSearch}>Search</button>
-      {/* )} */}
-    </div>
+
+      <button type="submit">Search</button>
+    </form>
   );
 }
