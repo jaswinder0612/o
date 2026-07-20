@@ -32,10 +32,7 @@ const platforms = [
     name: "TikTok",
     image: "/images/tiktok.png",
   },
-    {
-    name: "Terabox1",
-    image: "/images/terabox.png",
-  },
+  
   {
     name: "Xhamster",
     image: "/images/Xhamster.png",
@@ -64,7 +61,7 @@ export default function Platforms() {
         {platforms.map((platform) => (
           <div
             key={platform.name}
-            className="glass glass-blue flex h-[62px] font-bold items-center gap-3 rounded-[44px] px-[12px] py-[11px]"
+            className="liquid-glass flex h-[62px] font-normal items-center gap-3 rounded-[44px] px-[12px] py-[11px]"
           >
             <Image
               src={platform.image}
