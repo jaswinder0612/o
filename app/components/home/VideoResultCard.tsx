@@ -45,7 +45,7 @@ export default function VideoResultCard({ url }: Props) {
     };
 
     ws.onerror = (err) => {
-      console.error("WebSocket Error", err);
+      console.log("WebSocket Error", err);
     };
 
     ws.onclose = () => {
