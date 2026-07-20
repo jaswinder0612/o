@@ -1,11 +1,15 @@
 import axios from "axios";
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL;
+console.log("video", API_URL);
+
+
 export const getVideoInfo = async (data: {
   url: string;
   quality: string;
 }) => {
   const response = await axios.post(
-    "https://32cb-106-51-221-231.ngrok-free.app/video-info",
+    `${API_URL}/video-info`,
     data
   );
 

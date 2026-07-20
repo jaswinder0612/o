@@ -48,8 +48,8 @@ export default function Platforms() {
     <section id="resources" className="resources" aria-label="All resources">
       <h2>All Resources</h2>
       <div className="resource-list">
-        {platforms.map((platform) => (
-          <span className="resource-chip">
+        {platforms.map((platform, index) => (
+          <span className="resource-chip" key={index}>
             <span className="resource-icon">
               <Image
                 src={platform.image}

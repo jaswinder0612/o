@@ -6,4 +6,5 @@ export interface VideoInfo {
   quality: string;
   video_size: string;
   video_url: string;
+  artist:String
 }
